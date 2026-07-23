@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 I am a Backend Developer passionate about building scalable, secure, and efficient server-side applications. I specialize in designing RESTful APIs, implementing business logic, managing databases, and developing clean backend architectures using modern technologies.<br><br>I have experience working with Node.js, Express.js, SQL Server, Sequelize, and authentication systems including JWT and role-based access control. I focus on writing maintainable code, applying software engineering principles, and creating reliable solutions that improve application performance and user experience.<br><br>I enjoy solving complex problems, learning new technologies, and continuously improving my skills in backend development, database design, and system architecture.<br>
 
 
